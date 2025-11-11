@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon">
+  </head>
+  <body>
+    <nav id="desktop-nav">
+      <div class="logo">Letícia Mendes</div>
+      <div>
+        <ul class="nav-links">
+          <li><a href="#about">Sobre</a></li>
+          <li><a href="#skills">Habilidades</a></li>
+          <li><a href="#work-experience">Experiência</a></li>
+          <li><a href="#achievements">Conquistas</a></li>
+          <li><a href="#gallery">Galeria</a></li>
+          <li><a href="#contact">Contato</a></li>
+        </ul>
+      </div>
+    </nav>
+    <nav id="hamburger-nav">
+      <div class="logo">Letícia Mendes</div>
+      <div class="hamburger-menu">
+        <div class="hamburger-icon" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="menu-links">
+          <li><a href="#about" onclick="toggleMenu()">Sobre</a></li>
+          <li><a href="#skills" onclick="toggleMenu()">Habilidades</a></li>
+          <li><a href="#work-experience" onclick="toggleMenu()">Experiência</a></li>
+          <li><a href="#achievements" onclick="toggleMenu()">Conquistas</a></li>
+          <li><a href="#gallery" onclick="toggleMenu()">Galeria</a></li>
+          <li><a href="#contact" onclick="toggleMenu()">Contato</a></li>
+        </div>
+      </div>
+    </nav>
+    <section id="profile">
+      <div class="section__pic-container">
+        <div class="profile-image-wrapper">
+          <div class="orbiting-vehicle tractor">
+            <i class="fas fa-tractor"></i>
+          </div>
+          <img src="./assets/profile-pic.png" alt="Foto de perfil de Letícia Mendes" class="profile-main-image" />
+        </div>
+      </div>
+      <div class="section__text">
+        <p class="section__text__p1">Olá, eu sou</p>
+        <h1 class="title">Letícia Mendes de Souza</h1>
+        <p class="section__text__p2">Analista de Dados com foco em Manutenção
+        </p>
+        <div class="btn-container">
+          <button
+            class="btn btn-color-2"
+            onclick="window.open('./assets/cv_leticia.pdf.pdf')"
+          >
+            Baixar CV
+          </button>
+          <button class="btn btn-color-1" onclick="location.href='./#contact'">
+            Informações de Contato
+          </button>
+        </div>
+        <div id="socials-container">
+          <img
+            src="./assets/linkedin.png"
+            alt="Meu perfil do LinkedIn"
+            class="icon"
+            onclick="location.href='https://www.linkedin.com/in/leticiamendesdesouza/'"
+          />
+        </div>
+      </div>
+    </section>
+    <section id="about">
+      <p class="section__text__p1">Conheça Mais</p>
+      <h1 class="title">Sobre Mim</h1>
+      <div class="section-container">
+        <div class="section__pic-container">
+          <img
+            src="./assets/imagemdeperfil2.png"
+            alt="Foto de perfil"
+            class="about-pic about-pic-rectangular"
+          />
+        </div>
+        <div class="about-details-container">
+          <div class="about-containers">
+            <div class="details-container">
+              <img
+                src="./assets/experience.png"
+                alt="Ícone de experiência"
+                class="icon"
+              />
+              <h3>Experiência</h3>
+              <p>3+ anos <br />Mecânica de Manutenção</p>
+            </div>
+            <div class="details-container">
+              <img
+                src="./assets/education.png"
+                alt="Ícone de educação"
+                class="icon"
+              />
+              <h3>Educação</h3>
+              <p>Análise e Desenvolvimento de Sistemas<br />Tecnologia em Manutenção de Aeronaves<br />Técnico em Mecatrônica</p>
+            </div>
+          </div>
+          <div class="text-container">
+            <p>
+              <strong>Resumo profissional:</strong>
+            </p>
+            <p>
+              Profissional de Manutenção e Dados, com atuação focada em transformar rotinas de manutenção em gestão visual estratégica por meio de Power BI, automação de dados e integração de sistemas. Amplo domínio em criação de indicadores para manutenção preventiva, corretiva e preditiva, controle de backlog, disponibilidade de ativos, desempenho de equipes, gestão de estoque e consumo de recursos, apoiando decisões gerenciais com informações rápidas, confiáveis e visualmente estruturadas.
+            </p>
+            <p>
+              Experiência sólida com Power Apps e Power Automate na construção de formulários, fluxos e robôs para apontamento de OS, aprovação, notificações automáticas e consolidação de banco de dados, além de interface com SAP HANA e ambientes corporativos.
+            </p>
+            <p>
+              Forte atuação na implantação e revisão de processos de melhoria contínua (5S, Kaizen, PDCA, Ishikawa, TPM), conectando chão de fábrica e alta gestão através de dashboards executivos, padronização de apontamentos, projetos de otimização e soluções digitais que fortalecem segurança, eficiência operacional e cultura de performance em todos os níveis da organização.
+            </p>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Ícone de seta"
+        class="icon arrow"
+        onclick="location.href='./#skills'"
+      />
+    </section>
+    <section id="skills">
+      <p class="section__text__p1">Tecnologias e Ferramentas</p>
+      <h1 class="title">Habilidades</h1>
+      <div class="skills-marquee-wrapper">
+        <div class="skills-marquee">
+          <div class="skills-track">
+            <div class="skill-item">
+              <img src="./assets/powerbi.png" alt="Power BI" class="skill-image" />
+              <h3>Power BI</h3>
+            </div>
+            <div class="skill-item">
+              <img src="./assets/powerapps.png" alt="Power Apps" class="skill-image" />
+              <h3>Power Apps</h3>
+            </div>
+            <div class="skill-item">
+              <img src="./assets/poweratuomate.png" alt="Power Automate" class="skill-image" />
+              <h3>Power Automate</h3>
+            </div>
+            <div class="skill-item">
+              <img src="./assets/SAPHANA.png" alt="SAP HANA" class="skill-image" />
+              <h3>SAP HANA</h3>
+            </div>
+            <div class="skill-item">
+              <img src="./assets/ishikawa.png" alt="Ishikawa" class="skill-image" />
+              <h3>Ishikawa</h3>
+            </div>
+            <div class="skill-item">
+              <img src="./assets/5s.png" alt="5S" class="skill-image" />
+              <h3>5S</h3>
+            </div>
+            <!-- Duplicação para loop contínuo -->
+            <div class="skill-item">
+              <img src="./assets/powerbi.png" alt="Power BI" class="skill-image" />
+              <h3>Power BI</h3>
+            </div>
+            <div class="skill-item">
+              <img src="./assets/powerapps.png" alt="Power Apps" class="skill-image" />
+              <h3>Power Apps</h3>
+            </div>
+            <div class="skill-item">
+              <img src="./assets/poweratuomate.png" alt="Power Automate" class="skill-image" />
+              <h3>Power Automate</h3>
+            </div>
+            <div class="skill-item">
+              <img src="./assets/SAPHANA.png" alt="SAP HANA" class="skill-image" />
+              <h3>SAP HANA</h3>
+            </div>
+            <div class="skill-item">
+              <img src="./assets/ishikawa.png" alt="Ishikawa" class="skill-image" />
+              <h3>Ishikawa</h3>
+            </div>
+            <div class="skill-item">
+              <img src="./assets/5s.png" alt="5S" class="skill-image" />
+              <h3>5S</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Ícone de seta"
+        class="icon arrow"
+        onclick="location.href='./#work-experience'"
+      />
+    </section>
+    <section id="work-experience">
+      <p class="section__text__p1">Minha</p>
+      <h1 class="title">Experiência Profissional</h1>
+      <div class="timeline-container">
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-company-logo">
+              <img src="./assets/holambra.png" alt="Holambra" class="company-logo-img" />
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-date">ago 2024 - momento</div>
+              <h3>Mecânica em Manutenção</h3>
+              <h4>Holambra Cooperativa Agroindustrial</h4>
+              <p class="timeline-period">Tempo integral · Híbrido · 4 meses</p>
+              <p class="timeline-description">Atuação em manutenção industrial com foco em processos eficientes e qualidade.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-company-logo">
+              <img src="./assets/embraer.png" alt="Embraer" class="company-logo-img" />
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-date">nov 2023 - jul 2025</div>
+              <h3>Técnica em Manutenção</h3>
+              <h4>Embraer</h4>
+              <p class="timeline-period">Tempo integral · No local · 1 ano 9 meses</p>
+              <p class="timeline-description">Experiência profissional em manutenção industrial nas áreas elétrica, mecânica e mecatrônica. Manutenção preventiva, corretiva, programada e aplicação de TPM. Operação e manutenção de equipamentos industriais como rebitadoras Gemcor, máquinas CNC e sistemas automatizados. Desenvolvimento de soluções em Power BI voltadas à segurança operacional e otimização de dados, incluindo criação de dashboards estratégicos para suporte à gestão.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-company-logo">
+              <img src="./assets/eletrolux.png" alt="Electrolux" class="company-logo-img" />
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-date">jan 2023 - nov 2023</div>
+              <h3>Analista Internet of Things</h3>
+              <h4>Electrolux Group</h4>
+              <p class="timeline-period">Meio período · No local · 11 meses</p>
+              <p class="timeline-description">Abastecimento de peças na área de esmaltação, controle de fluxo e suporte à produção. Atuação em inspeção e controle de qualidade. Testes de placas eletrônicas e componentes. Desenvolvimento de projetos de automação industrial e soluções IoT voltados para otimização de processos e monitoramento remoto.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Ícone de seta"
+        class="icon arrow"
+        onclick="location.href='./#achievements'"
+      />
+    </section>
+    <section id="achievements">
+      <p class="section__text__p1">Minhas</p>
+      <h1 class="title">Conquistas e Olimpíadas</h1>
+      <div class="achievements-container">
+        <div class="achievement-item achievement-gold">
+          <div class="achievement-icon">
+            <i class="fas fa-medal"></i>
+          </div>
+          <div class="achievement-content">
+            <h3>Medalha de Ouro</h3>
+            <p>Olimpíada Brasileira de Biologia (OBB) 2022</p>
+          </div>
+        </div>
+        <div class="achievement-item achievement-gold">
+          <div class="achievement-icon">
+            <i class="fas fa-medal"></i>
+          </div>
+          <div class="achievement-content">
+            <h3>Medalha de Ouro</h3>
+            <p>Olimpíada Brasileira de Astronomia e Astronáutica (OBA) 2022</p>
+          </div>
+        </div>
+        <div class="achievement-item achievement-gold">
+          <div class="achievement-icon">
+            <i class="fas fa-medal"></i>
+          </div>
+          <div class="achievement-content">
+            <h3>Medalha de Ouro</h3>
+            <p>Olimpíada Brasileira de Robótica (OBR) 2021</p>
+          </div>
+        </div>
+        <div class="achievement-item achievement-silver achievement-center">
+          <div class="achievement-icon">
+            <i class="fas fa-medal"></i>
+          </div>
+          <div class="achievement-content">
+            <h3>Medalha de Prata</h3>
+            <p>Olimpíada Brasileira de Robótica (OBR) 2020 e 2022</p>
+          </div>
+        </div>
+        <div class="achievement-item achievement-participant achievement-center">
+          <div class="achievement-icon">
+            <i class="fas fa-certificate"></i>
+          </div>
+          <div class="achievement-content">
+            <h3>Participante</h3>
+            <p>Olimpíada Brasileira de Robótica (OBR) – 2020, 2021 e 2022</p>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Ícone de seta"
+        class="icon arrow"
+        onclick="location.href='./#gallery'"
+      />
+    </section>
+    <section id="gallery">
+      <p class="section__text__p1">Meus</p>
+      <h1 class="title">Projetos e Trabalhos</h1>
+      <div class="gallery-container">
+        <div class="swiper gallery-swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="./assets/poweerbi.jpg" alt="Projeto 1" class="gallery-image" />
+            </div>
+            <div class="swiper-slide">
+              <img src="./assets/aviao.png" alt="Projeto 2" class="gallery-image" />
+            </div>
+            <div class="swiper-slide">
+              <img src="./assets/algodao.png" alt="Projeto 3" class="gallery-image" />
+            </div>
+            <div class="swiper-slide">
+              <img src="./assets/sol.png" alt="Projeto 4" class="gallery-image" />
+            </div>
+            <div class="swiper-slide">
+              <img src="./assets/painel.png" alt="Projeto 5" class="gallery-image" />
+            </div>
+
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Ícone de seta"
+        class="icon arrow"
+        onclick="location.href='./#contact'"
+      />
+    </section>
+    <section id="contact">
+      <p class="section__text__p1">Entre em Contato</p>
+      <h1 class="title">Contate-me</h1>
+      <div class="contact-info-upper-container">
+        <div class="contact-info-container">
+          <img
+            src="./assets/email.png"
+            alt="Ícone de email"
+            class="icon contact-icon email-icon"
+          />
+          <p><a href="mailto:examplemail@gmail.com">leticia.mendes123z@gmail.com</a></p>
+        </div>
+        <div class="contact-info-container">
+          <img
+            src="./assets/linkedin.png"
+            alt="Ícone do LinkedIn"
+            class="icon contact-icon"
+          />
+          <p><a href="https://www.linkedin.com/in/leticiamendesdesouza/">LinkedIn</a></p>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <nav>
+        <div class="nav-links-container">
+          <ul class="nav-links">
+            <li><a href="#about">Sobre</a></li>
+            <li><a href="#skills">Habilidades</a></li>
+            <li><a href="#work-experience">Experiência</a></li>
+            <li><a href="#achievements">Conquistas</a></li>
+            <li><a href="#gallery">Galeria</a></li>
+            <li><a href="#contact">Contato</a></li>
+          </ul>
+        </div>
+      </nav>
+      <p>Copyright &#169; 2025 Letícia Mendes. Todos os Direitos Reservados.</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,241 @@
+@media screen and (max-width: 1400px) {
+  #profile {
+    height: 83vh;
+    margin-bottom: 6rem;
+  }
+  .about-containers {
+    flex-wrap: wrap;
+  }
+  #contact,
+  #projects,
+  #skills {
+    height: fit-content;
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  #desktop-nav {
+    display: none;
+  }
+  #hamburger-nav {
+    display: flex;
+  }
+  #experience,
+  .experience-details-container {
+    margin-top: 2rem;
+  }
+  #profile,
+  .section-container {
+    display: block;
+  }
+  .arrow {
+    display: none;
+  }
+  section,
+  .section-container {
+    height: fit-content;
+  }
+  section {
+    margin: 0 5%;
+  }
+  .section__pic-container {
+    width: 275px;
+    height: 275px;
+    margin: 0 auto 2rem;
+  }
+  .about-containers {
+    margin-top: 0;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  #contact,
+  footer {
+    height: 40vh;
+  }
+  #profile {
+    height: 83vh;
+    margin-bottom: 0;
+  }
+  article {
+    font-size: 1rem;
+  }
+  footer nav {
+    height: fit-content;
+    margin-bottom: 2rem;
+  }
+  .about-containers,
+  .contact-info-upper-container,
+  .btn-container {
+    flex-wrap: wrap;
+  }
+  .contact-info-container {
+    margin: 0;
+  }
+  .contact-info-container p,
+  .nav-links li a {
+    font-size: 1rem;
+  }
+  .experience-sub-title {
+    font-size: 1.25rem;
+  }
+  .logo {
+    font-size: 1.5rem;
+  }
+  .nav-links {
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: center;
+  }
+  .section__pic-container {
+    width: auto;
+    height: 46vw;
+    justify-content: center;
+  }
+  .section__text__p2 {
+    font-size: 1.25rem;
+  }
+  .title {
+    font-size: 2rem;
+  }
+  .text-container {
+    text-align: justify;
+  }
+  .skills-marquee-wrapper {
+    margin: 2rem 0;
+    padding: 1rem 0;
+  }
+  .skills-marquee-wrapper::before,
+  .skills-marquee-wrapper::after {
+    width: 50px;
+  }
+  .skills-track {
+    gap: 1.5rem;
+    animation-duration: 18s;
+  }
+  .skill-item {
+    padding: 0.8rem 1rem;
+    min-width: 120px;
+    max-width: 140px;
+  }
+  .skill-image {
+    height: 40px;
+    max-width: 100px;
+    margin-bottom: 0.6rem;
+  }
+  .skill-item h3 {
+    font-size: 0.75rem;
+  }
+  .timeline {
+    padding: 0 1rem;
+  }
+  .timeline::before {
+    left: 25px;
+  }
+  .timeline-item {
+    padding-left: 3.5rem;
+    margin-bottom: 2.5rem;
+  }
+  .timeline-item::before {
+    left: 18px;
+    width: 14px;
+    height: 14px;
+    border-width: 3px;
+  }
+  .timeline-date {
+    position: static;
+    width: 100%;
+    text-align: left;
+    font-size: 0.75rem;
+    margin-bottom: 0.5rem;
+    padding: 0;
+  }
+  .timeline-company-logo {
+    position: static;
+    margin: 0 auto 1rem;
+    width: 70px;
+    height: 70px;
+    padding: 0.5rem;
+  }
+  .timeline-content {
+    padding: 1.2rem;
+    text-align: center;
+  }
+  .timeline-content h3 {
+    font-size: 1.1rem;
+  }
+  .timeline-content h4 {
+    font-size: 1rem;
+  }
+  .timeline-description {
+    font-size: 0.85rem;
+  }
+  .achievements-container {
+    grid-template-columns: 1fr;
+    padding: 0 1rem;
+    gap: 1rem;
+  }
+  .achievement-center {
+    grid-column: 1;
+  }
+  .achievement-item:nth-child(4),
+  .achievement-item:nth-child(5) {
+    grid-row: auto;
+  }
+  .profile-image-wrapper {
+    width: 300px;
+    height: 300px;
+  }
+  .profile-main-image {
+    width: 220px;
+    height: 220px;
+  }
+  .orbiting-vehicle {
+    width: 40px;
+    height: 40px;
+    font-size: 1.5rem;
+  }
+  @keyframes orbitTractor {
+    0% {
+      transform: rotate(0deg) translateX(150px) rotate(-90deg);
+    }
+    25% {
+      transform: rotate(90deg) translateX(150px) rotate(0deg);
+    }
+    50% {
+      transform: rotate(180deg) translateX(150px) rotate(90deg);
+    }
+    75% {
+      transform: rotate(270deg) translateX(150px) rotate(180deg);
+    }
+    100% {
+      transform: rotate(360deg) translateX(150px) rotate(270deg);
+    }
+  }
+  .achievement-item {
+    padding: 1.5rem 1rem;
+  }
+  .achievement-icon {
+    width: 60px;
+    height: 60px;
+  }
+  .achievement-icon i {
+    font-size: 2.5rem;
+  }
+  #about .section__pic-container {
+    width: 100%;
+    max-width: 350px;
+    min-width: 280px;
+  }
+  #about .about-pic-rectangular {
+    max-width: 100%;
+    min-width: 100%;
+  }
+  .gallery-container {
+    padding: 0 0.5rem;
+    margin: 1rem auto;
+  }
+  .gallery-image {
+    border-radius: 0.75rem;
+  }
+}
