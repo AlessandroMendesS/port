@@ -739,6 +739,7 @@ footer p {
   position: relative;
   padding-top: 1rem;
   padding-bottom: 2rem;
+  overflow: visible;
 }
 
 /* TIMELINE SECTION */
@@ -1013,4 +1014,46 @@ footer p {
   display: block;
   border-radius: 1rem;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* EDUCATION SECTION */
+
+#education {
+  position: relative;
+  padding-top: 1rem;
+  padding-bottom: 2rem;
+}
+
+.education-list {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 2rem;
+}
+
+.education-item {
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.education-item:last-child {
+  border-bottom: none;
+}
+
+.education-item h3 {
+  color: var(--text-color);
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.education-institution {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  margin-bottom: 0.25rem;
+}
+
+.education-year {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin: 0;
 }

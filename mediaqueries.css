@@ -37,6 +37,7 @@
   }
   section {
     margin: 0 5%;
+    overflow: visible;
   }
   .section__pic-container {
     width: 275px;
@@ -48,14 +49,23 @@
   }
 }
 
+
 @media screen and (max-width: 600px) {
   #contact,
   footer {
     height: 40vh;
   }
   #profile {
-    height: 83vh;
-    margin-bottom: 0;
+    min-height: auto;
+    height: auto;
+    margin-bottom: 1rem;
+    padding: 1rem 0;
+    gap: 2rem;
+  }
+  section {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    margin: 0 5%;
   }
   article {
     font-size: 1rem;
@@ -126,18 +136,23 @@
   .skill-item h3 {
     font-size: 0.75rem;
   }
+  .timeline-container {
+    margin: 0.5rem 0;
+    padding: 0.5rem 0;
+  }
   .timeline {
-    padding: 0 1rem;
+    padding: 0 0.5rem;
+    max-width: 100%;
   }
   .timeline::before {
-    left: 25px;
+    left: 20px;
   }
   .timeline-item {
-    padding-left: 3.5rem;
-    margin-bottom: 2.5rem;
+    padding-left: 3rem;
+    margin-bottom: 2rem;
   }
   .timeline-item::before {
-    left: 18px;
+    left: 13px;
     width: 14px;
     height: 14px;
     border-width: 3px;
@@ -152,23 +167,36 @@
   }
   .timeline-company-logo {
     position: static;
-    margin: 0 auto 1rem;
-    width: 70px;
-    height: 70px;
-    padding: 0.5rem;
+    margin: 0 auto 0.75rem;
+    width: 60px;
+    height: 60px;
+    padding: 0.4rem;
   }
   .timeline-content {
-    padding: 1.2rem;
+    padding: 1rem;
     text-align: center;
+    margin: 0;
   }
   .timeline-content h3 {
-    font-size: 1.1rem;
+    font-size: 1rem;
+    margin-bottom: 0.3rem;
   }
   .timeline-content h4 {
-    font-size: 1rem;
+    font-size: 0.9rem;
+    margin-bottom: 0.3rem;
+  }
+  .timeline-period {
+    font-size: 0.8rem;
+    margin-bottom: 0.5rem;
   }
   .timeline-description {
-    font-size: 0.85rem;
+    font-size: 0.8rem;
+    line-height: 1.4;
+  }
+  #work-experience {
+    padding-top: 0.5rem;
+    padding-bottom: 1rem;
+    overflow: visible;
   }
   .achievements-container {
     grid-template-columns: 1fr;
@@ -222,10 +250,15 @@
   .achievement-icon i {
     font-size: 2.5rem;
   }
+  #about {
+    padding-top: 0.5rem;
+    padding-bottom: 1rem;
+  }
   #about .section__pic-container {
     width: 100%;
     max-width: 350px;
     min-width: 280px;
+    margin-bottom: 1rem;
   }
   #about .about-pic-rectangular {
     max-width: 100%;
@@ -237,5 +270,20 @@
   }
   .gallery-image {
     border-radius: 0.75rem;
+  }
+  .education-list {
+    padding: 0 1rem;
+  }
+  .education-item {
+    padding: 1.25rem 0;
+  }
+  .education-item h3 {
+    font-size: 1rem;
+  }
+  .education-institution {
+    font-size: 0.9rem;
+  }
+  .education-year {
+    font-size: 0.85rem;
   }
 }
